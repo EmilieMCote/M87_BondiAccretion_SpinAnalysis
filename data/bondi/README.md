@@ -2,17 +2,25 @@
 
 This directory contains simulation outputs from relativistic Bondi accretion models evolved using Athena++ to investigate the dynamics of matter accreting onto black holes.
 
-## Simulation Runs
+## Simulation Models
 
-- [Run 1](run1/)
-- [Run 2](run2/)
-- [Run 3](run3/)
-- [Run 4](run4/)
-- [Run 5](run5/)
+| Dataset | Spin Parameter | Black Hole Model |
+|---|---:|---|
+| [spin_0.00](spin_0.00/) | 0.00 | Nonrotating (Schwarzschild) |
+| [spin_0.40](spin_0.40/) | 0.40 | Rotating (Kerr) |
+| [spin_0.95](spin_0.95/) | 0.95 | Rapidly rotating (Kerr) |
 
-Each directory contains recovered simulation snapshots, retaining the original Athena++ output filenames and simulation run identifiers.
+## File Formats
+
+- `.athdf` — Athena++ HDF5 simulation outputs containing numerical grid data and physical quantities.
+- `.athdf.xdmf` — Associated metadata files supporting scientific visualization of HDF5 datasets.
+
+Original simulation filenames and snapshot indices are preserved.
 
 ## Analysis and Visualization
 
-- [Analysis Notebooks](../../notebooks/)
-- [Simulation Animations](../../animations/)
+- [Black Hole Spin Comparison](../notebooks/M87_Spin_Comparison.ipynb)
+- [Analysis Notebooks](../notebooks/)
+- [Simulation Animations](../animations/)
+
+Each directory contains recovered simulation snapshots, retaining the original Athena++ output filenames and simulation run identifiers
